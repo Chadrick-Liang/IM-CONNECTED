@@ -1,8 +1,16 @@
-# Elements of Software Engineering 50.003 2025 Project
-## CT12
+# Elements of Software Engineering Project
 
 ## About
-IM-CONNECTED is a project under 50.003 Elements of Software Construction. The goal is to design a webapp designed for LionDefenders's needs to allievate the stresses and workload experienced by Caregivers.
+IM-CONNECTED fulfils the LionDefenders' goal of providing support for caregivers. It is a webapp designed to allievate the stresses and workload experienced by Caregivers by providing community through a forum, organization through an OCR medication identifier-tracker, as well as an emotional outlet through the therapy AI chatbot.
+
+## Contributors
+- [Rayen Seah Min Jun](https://github.com/FinalRaye)
+- [Sean Tan Yi Jie](https://github.com/Bearson678)
+- [Fazeelathunnisa d/o Jafar Sathik Basha](https://github.com/iamfazeela)
+- [Iris Chan Hui Qi](https://github.com/mhmmleanne)
+- [Mariano Guillermo Vicente Perdices](https://github.com/Yano789)
+- [Hoon Kiah Yen](https://github.com/etherealseven)
+- Chadrick Liang
 
 ## How to run 
 ### Locally without docker
